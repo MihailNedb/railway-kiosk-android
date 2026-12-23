@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="325dp"
+    android:height="165dp"
+    android:viewportWidth="650"
+    android:viewportHeight="330">
+
+    <!-- shadow -->
+    <path
+        android:fillColor="#8C020B14"
+        android:pathData="M80,285a260,18 0 1,0 520,0a260,18 0 1,0 -520,0z" />
+
+    <!-- body -->
+    <path
+        android:fillColor="#C7DBE9"
+        android:pathData="M70,230L115,119q13,-34 51,-34h335q38,0 57,34l45,111q8,20 -16,29H91q-31,-4 -21,-29z" />
+    <path
+        android:fillColor="#DBE8F1"
+        android:pathData="M119,133q13,-29 46,-29h326q25,0 40,29l27,70H92z" />
+    <path
+        android:fillColor="#0B2A44"
+        android:pathData="M138,137q10,-19 31,-19h307q20,0 30,19l17,48H119z" />
+    <path
+        android:fillColor="#1688C9"
+        android:pathData="M112,202h464l15,30q8,17 -16,20H90q-19,-4 -12,-20z" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#E6E9F7FF"
+        android:strokeWidth="5"
+        android:pathData="M90,254h487" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#B388A9BF"
+        android:strokeWidth="4"
+        android:pathData="M177,120v67m77,-67v67m77,-67v67m77,-67v67m77,-67v67" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#F6FBFF"
+        android:strokeWidth="7"
+        android:strokeLineCap="round"
+        android:pathData="M75,222h22m473,0h19" />
+
+    <!-- wheels -->
+    <path
+        android:fillColor="#101E2D"
+        android:pathData="M155,261a23,23 0 1,0 46,0a23,23 0 1,0 -46,0z" />
+    <path
+        android:fillColor="#7992A8"
+        android:pathData="M168,261a10,10 0 1,0 20,0a10,10 0 1,0 -20,0z" />
+    <path
+        android:fillColor="#101E2D"
+        android:pathData="M464,261a23,23 0 1,0 46,0a23,23 0 1,0 -46,0z" />
+    <path
+        android:fillColor="#7992A8"
+        android:pathData="M477,261a10,10 0 1,0 20,0a10,10 0 1,0 -20,0z" />
+
+    <!-- headlights -->
+    <path
+        android:fillColor="#D8F6FF"
+        android:pathData="M89,224q-7,-10 2,-17h19v18zm479,0v-17h19q9,7 3,17z" />
+
+    <!-- pantograph -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#8AA9BF"
+        android:strokeWidth="5"
+        android:pathData="M300,85V69h78v16" />
+</vector>
